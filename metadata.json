@@ -1,0 +1,6 @@
+{
+  "name": "MailShield AI",
+  "description": "Email Security Analyzer. Analyze SPF, DKIM and DMARC records with enterprise-grade reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
